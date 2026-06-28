@@ -15,6 +15,7 @@ lives in Postgres tables prefixed by queue name (`t_`, `r_`, `c_`, `e_`, `w_`).
 - **sdks/typescript/** - TypeScript SDK (`absurd-sdk` on npm)
 - **habitat/** - Go-based web UI for monitoring tasks, runs, and events
 - **absurdctl** - Python-based CLI tool for queue/task management and debugging
+- **sdks/java/** - Java SDK (`dev.earendilworks:absurd-sdk` on Maven) *(experimental)*
 - **tests/** - Python test suite using psycopg and testcontainers
 
 ## Building and Testing

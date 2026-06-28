@@ -54,6 +54,7 @@ Currently SDKs exist for the following languages:
 * [TypeScript](sdks/typescript) (and JavaScript)
 * [Python](sdks/python)
 * [Go](sdks/go/absurd) *(experimental bootstrap)*
+* [Java](sdks/java) *(experimental bootstrap)*
 
 ## Push vs Pull
 
